@@ -41,6 +41,10 @@ a { TEXT-DECORATION:none }
 
 <h2 id='2027'>2027</h2>
 
+### <span style="color:rgb(39, 117, 182)">Membership Inference Attacks in Merged LLMs: Measurement, Explanation, and Mitigation</span>
+<font size="3"><b>Zeyuan Chen</b>, Chao Zhou, Boyang Zhang, Rebekka Burkholz;
+<i>USENIX Security 2027</i></font>
+
 ### <span style="color:rgb(39, 117, 182)">Can We Trust LLM Security Research? A Reproducibility Study of Large Language Model Security Papers in Tier-1 Security Conferences</span>
 <font size="3"><b>Zeyuan Chen</b>, Ye Leng, Chi Cui, Mengfei Liang, Bo Shao, Xinyu Zhang, Yun Shen, Michael Backes, Xinyue Shen, Yang Zhang;
 <i>IEEE S&P 2027</i></font>
